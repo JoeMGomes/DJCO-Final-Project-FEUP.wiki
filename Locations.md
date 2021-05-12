@@ -11,3 +11,52 @@
 * [Level 1: Tutorial](https://app.nuclino.com/t/b/8add9887-689c-408f-8459-6336d2c42024)
 
 ## Connections to other areas
+
+# Patio
+
+## General description
+
+### Inspiration
+
+## Levels that use this area
+
+* 
+
+## Connections to other areas
+
+# Bath Room
+
+## General description
+
+### Inspiration
+
+
+## Levels that use this area
+
+* 
+
+## Connections to other areas
+
+# Entrance
+
+## General description
+
+### Inspiration
+
+## Levels that use this area
+
+* 
+
+## Connections to other areas
+
+# Security Room
+
+## General description
+
+### Inspiration
+
+## Levels that use this area
+
+* 
+
+## Connections to other areas
