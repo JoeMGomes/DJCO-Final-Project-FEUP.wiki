@@ -6,6 +6,6 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 
 ## Our team
 
-* **Dev: **
+* **Dev:**
 * **Modelling:** 
-* **Sound: **
+* **Sound:**
