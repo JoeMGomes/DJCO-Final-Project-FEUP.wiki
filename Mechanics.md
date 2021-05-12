@@ -1,4 +1,3 @@
-# Physics
 
 ## Dialog System
 Throughout the Asylum there will be NPC's that provide information through speaking with Damian. The dialog system allows the player to choose what to say/ask the NPC and they will answer accordingly. Choosing the wrong question may cause Damian to suffer the consequences of trusting an Asylum patient but sometimes being bold enough to trust a stranger may be beneficial for Damian's progress.
