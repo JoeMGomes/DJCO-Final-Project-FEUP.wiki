@@ -1,1 +1,1 @@
-[https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Game-Overview](Game Overview)
+[Game Overview](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Game-Overview)
