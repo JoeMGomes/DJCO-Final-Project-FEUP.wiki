@@ -8,7 +8,7 @@
 
 ## Levels that use this area
 
-* [Level 1: Tutorial](https://app.nuclino.com/t/b/8add9887-689c-408f-8459-6336d2c42024)
+* [Level 1: Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1:-Tutorial)
 
 ## Connections to other areas
 
