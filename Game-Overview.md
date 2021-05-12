@@ -28,8 +28,3 @@ Learn more about the [Locations](https://app.nuclino.com/t/b/a2978385-c3b6-4608-
 
 # Project scope
 
-## Our team
-
-* **Dev: **
-* **Modelling:** 
-* **Sound: **
