@@ -13,9 +13,9 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Patient 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%232)
   * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%233)
 * Levels
-  * [Level 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1:-Tutorial)
-  * [Level 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-2:-Explore)
-  * [Level 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3:-Endgame)
+  * [Level 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1-Tutorial)
+  * [Level 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-2-Explore)
+  * [Level 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)
   * [Models and Textures](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Models-and-Textures)
