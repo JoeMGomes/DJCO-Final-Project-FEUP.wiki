@@ -4,7 +4,9 @@
 
 ### Inspiration
 
-![59705ea5-5893-4d71-98e1-d8e15728514c.png](https://files.nuclino.com/files/5628fb57-2a8c-42b6-994a-6c6034dd6dbd/59705ea5-5893-4d71-98e1-d8e15728514c.png)![3352d363-7d6d-4a56-af67-ef8d8a0a01c7.png](https://files.nuclino.com/files/ceeeca42-107c-42e8-b8ce-5121202b6052/3352d363-7d6d-4a56-af67-ef8d8a0a01c7.png)
+[[images/padded/padded-bed.jpg]]
+
+[[images/padded/padded-door.jpg]]
 
 ## Levels that use this area
 
