@@ -2,6 +2,8 @@
 
 ## Asylum
 
+[[images/concept/corridor.jpg]]
+
 # Characters
 
 ## Patients
