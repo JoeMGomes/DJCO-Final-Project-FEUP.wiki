@@ -8,4 +8,4 @@
 
 ---
  
-Art Credit: 
+Art Credit: Diana Costa
