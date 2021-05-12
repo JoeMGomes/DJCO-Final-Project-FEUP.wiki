@@ -1,7 +1,0 @@
-# Game progression
-
-...
-
-# Objectives
-
-...
