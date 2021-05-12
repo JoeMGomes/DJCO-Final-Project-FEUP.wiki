@@ -6,6 +6,13 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 
 ## Our team
 
-* **Dev:**
+* **Dev:** 
+  * David Dinis
+  * Henrique Freitas
+  * João Pinto
+  * José Gomes
 * **Modelling:** 
+  * Diana Costa
 * **Sound:**
+  * Sónia Silva
+  * José Magalhães
