@@ -5,6 +5,12 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 * [Game Overview](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Game-Overview)  
 * [Story](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Story) 
 * [Locations](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Locations)
+  * [Padded Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Padded-Room)
+  * Bath Room
+  * Canteen/Kitchen
+  * Hydrotherapy Room 
+  * Patients Dorm
+  * Security Room
 * [Gameplay](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Gameplay)
 * [Mechanics](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Mechanics)
 * Characters
@@ -12,10 +18,10 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Patient 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%231)
   * [Patient 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%232)
   * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%233)
-* Levels
-  * [Level 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1--Tutorial)
-  * [Level 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-2-Explore)
-  * [Level 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
+* Levels - The game will not be composed of traditional levels with a clear start and end but rather a continuous progression around different Asylum places.
+  * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1-Tutorial)
+  * [Stage 2 - Exploration](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-2-Explore)
+  * [Stage 3 - End Game](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)
   * [Models and Textures](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Models-and-Textures)
