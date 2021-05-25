@@ -14,7 +14,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Entrance](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Entrance)
 * [Gameplay](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Gameplay)
 * [Mechanics](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Mechanics)
-* Characters
+* [Characters](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Characters)
   * [Damian (Protagonist)](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Damian-(Protagonist))
   * [Patient 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%231)
   * [Patient 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%232)

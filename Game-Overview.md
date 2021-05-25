@@ -24,7 +24,7 @@ Uncover the truth of a brutal Asylum, as a newly-arrived patient that finds hims
 
 Damian's Delusion is a puzzle horror game set in a early XX century Asylum. The player takes on the role of Damian, a recent patient and gets to explore the asylum while trying to escape it, with or without learning what happened to him.
 
-Learn more about the [Locations](https://app.nuclino.com/t/b/a2978385-c3b6-4608-be8b-0fda431a124d), [Story](https://app.nuclino.com/t/b/757547f2-3675-41c2-a5e7-8a39d20ff3b4), and [Characters](https://app.nuclino.com/t/b/c7db6e9a-0e8b-4330-95b7-1432c6ab1765) of the game.
+Learn more about the [Locations](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Locations), [Story](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Story), and [Characters](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Characters) of the game.
 
 # Project scope
 
