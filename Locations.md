@@ -2,11 +2,15 @@
 
 The game takes place in an old, early 20th century, asylum for the mentally ill. The Asylum is in very bad shape with extremely poor higienic conditions and lacking maintenance. Most of the game action will take place in a single floor of the Asylum.
 
-Initial drafts of the Asylum looked like this (designed by the Dev team):  
-[[images/layout/layout-dev.jpg]] 
+Initial drafts of the Asylum looked like this (designed by the Dev team): 
+ 
+<img src="images/layout/layout-dev.jpg" alt="drawing" width="600"/>
+
 
 But the layout was refined by the modeling team (Diana Costa) to be more cohesive and structured:  
-[[images/layout/layout-diana.jpg]] 
+
+<img src="images/layout/layout-diana.jpg" alt="drawing" width="600"/>
+
 
 
 # Padded Room
