@@ -8,3 +8,7 @@ The amount of items that Damian can carry will also change the way he progresses
 
 ### Items and interaction
 Items will be around the game-world and Damian will be able to pick them up/ interact with them. Small objects like keys and tools may be pickable and stored in the Inventory and other objects like locked doors may only be unlocked if Damian has the key for that specific door.
+
+## Knowledge System
+
+Throughout the game the player can acquire knowledge that unlocks different interactions with players and objects. For example, the player has a interaction with a NPC that says some basic stuff, but after interacting with a locked door, a new interaction with the NPC appears with hints about the door.
