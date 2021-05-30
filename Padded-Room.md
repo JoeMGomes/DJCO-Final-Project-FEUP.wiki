@@ -11,7 +11,7 @@ The padded room was and still is a common place in asylums and prisons. It was u
 
 ## Levels that use this area
 
-* [Stage 1: Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1-Tutorial)
+* [Stage 1: Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Tutorial-Area)
 
 ## Connections to other areas
 

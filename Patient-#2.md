@@ -8,7 +8,7 @@ Nervous man, twitchy, unpredictable.
 
 # Appearance
 
-Crazy
+Crazy, bruised because of the restraints.
 
 # Dialogue Options
 **Initial Dialogue**: You there, help me get free. They tied me up here.  
@@ -23,4 +23,6 @@ Crazy
 **Response 3**: Thank you, it was hurting my chest... / Keep the knife. It may be handy...  
 
 **Option 4**: *(Requires Knife Knowledge)* Thanks for the gift... *Kill him*  
-**Response 4**: Oof *Dies in spanish*
+**Response 4**: Oof *Dies painfully*
+
+**Note:** '/' means a break in the dialogue screen ( need to press continue)

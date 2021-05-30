@@ -22,7 +22,7 @@ Uncover the truth of a brutal Asylum, as a newly-arrived patient that finds hims
 
 ## Theme and setting
 
-Damian's Delusion is a puzzle horror game set in a early XX century Asylum. The player takes on the role of Damian, a recent patient and gets to explore the asylum while trying to escape it, with or without learning what happened to him.
+Damian's Delusion is a puzzle horror game set in a early 20th century Asylum. The player takes on the role of Damian, a recent patient and gets to explore the asylum while trying to escape it, with or without learning what happened to him.
 
 Learn more about the [Locations](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Locations), [Story](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Story), and [Characters](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Characters) of the game.
 

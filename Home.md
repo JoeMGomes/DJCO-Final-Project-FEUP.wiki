@@ -20,8 +20,10 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Patient 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%232)
   * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%233)
 * Levels - The game will not be composed of traditional levels with a clear start and end but rather a continuous progression around different Asylum places.
-  * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1-Tutorial)
-  * [Stage 2 - Dorm Area](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Dorm-Area)
+  * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Tutorial-Area)
+  * Stage 2
+    * [Dorm Area](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Dorm-Area)
+    * [Rest of the Asylum](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Free-Roam)
   * [Stage 3 - End Game](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)
@@ -41,5 +43,5 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 * **Modelling:** 
   * Diana Costa
 * **Sound:**
-  * Sónia Silva
   * José Magalhães
+  * Sónia Silva
