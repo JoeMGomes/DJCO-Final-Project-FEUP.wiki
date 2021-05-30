@@ -21,7 +21,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%233)
 * Levels - The game will not be composed of traditional levels with a clear start and end but rather a continuous progression around different Asylum places.
   * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-1-Tutorial)
-  * [Stage 2 - Exploration](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-2-Explore)
+  * [Stage 2 - Dorm Area](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Dorm-Area)
   * [Stage 3 - End Game](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)
