@@ -20,8 +20,8 @@ Hung over
 **Option 2**: Where is the staff?  
 **Response 2**: Why do you care? / It's all over anyway / We only need to live and forget...  
 
-**Option 3**: What is the deal with the other guy?  
-**Response 3**: Who? The screamy one? Try to avoid him, he ain't very sane, even foan Asylum patient.  
+**Option 3**: Do you know the code to the safe in the kitchen?   (Needs safe knowledge)
+**Response 3**: If I knew... That's where they keep the good stuff / Bring me what's inside and I let you through / I could only ever see them put 8-3, and it opened
 
 **Option 4**: * Give Alcohol (Needs alcohol)   
 **Response 4**: Now we are talking / I dont know why you want to go there / But good luck *Sips wine* *Gives key*   
