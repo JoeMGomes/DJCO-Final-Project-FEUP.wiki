@@ -23,7 +23,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Tutorial-Area)
   * Stage 2
     * [Dorm Area](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Dorm-Area)
-    * [Rest of the Asylum](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Free-Roam)
+    * [Kitchen Area](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Kitchen-Area)
   * [Stage 3 - End Game](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Level-3-Endgame)
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)

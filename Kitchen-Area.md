@@ -11,7 +11,7 @@ In this area Damian will have more rooms to explore, including the canteen, kitc
 
 # Location(s)
 ### Overview
-<img src="images/layout/dorm-area.jpg" alt="drawing" width="700"/>  
+<img src="images/layout/kitchen.jpg" alt="drawing" width="300"/>  
 
 ### Location list
 * [Kitchen](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Canteen-&-Kitchen)
