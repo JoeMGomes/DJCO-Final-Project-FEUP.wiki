@@ -5,3 +5,6 @@ You play the game as Damian, a complicated man that got himself hospitalized at 
 The Asylum is filled with all sorts of mentally ill patients, but as yourself, they might not be there for valid reasons. Throughout the escape, Damian encounters various other patients with different agendas- can everyone be trusted in an Asylum?
 
 # Key plot elements
+
+* Damian is locked in as Asylum.
+* He wants to escape
