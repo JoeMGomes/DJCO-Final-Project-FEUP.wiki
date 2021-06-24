@@ -10,7 +10,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Canteen/Kitchen](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Canteen)
   * [Hydrotherapy Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Hydrotherapy-Room)
   * [Patients Dorm](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patients-Dorm)
-  * [Security Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Security-Room)
+  * [Surgery Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Surgery-Room)
   * [Entrance](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Entrance)
 * [Gameplay](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Gameplay)
 * [Mechanics](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Mechanics)
@@ -19,6 +19,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Patient 1](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%231)
   * [Patient 2](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%232)
   * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-%233)
+  * [Patient 3](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patient-4)
 * Levels - The game will not be composed of traditional levels with a clear start and end but rather a continuous progression around different Asylum places.
   * [Stage 1 - Tutorial](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Tutorial-Area)
   * Stage 2
