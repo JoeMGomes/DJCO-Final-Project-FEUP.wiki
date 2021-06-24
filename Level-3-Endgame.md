@@ -11,7 +11,8 @@ But no matter what Damian will never successfully leave the asylum.
 
 # Location(s)
 
-* [Hydrotherapy room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Hydrotherapy-Room)
+* [Hydrotherapy room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Hydrotherapy-Room)´
+* [Surgery Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Surgery-Room)
 
 # Level walkthrough
 
