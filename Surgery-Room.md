@@ -1,5 +1,5 @@
 
-# Security Room
+# Surgery Room
 
 ## General description
 
