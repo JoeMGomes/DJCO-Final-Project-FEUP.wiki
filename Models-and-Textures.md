@@ -23,3 +23,9 @@ Stove: "Gas Stove" (https://skfb.ly/69pGD) by Francesco Coldesina is licensed un
 # Menu 
 
 [BACKGROUND] https://www.setaswall.com/dark-wallpapers/dark-wallpapes-17-1920-x-1200/
+
+
+
+# Rest
+
+All other assets used in the project were either made by us or our 3D Modeller Diana Costa
