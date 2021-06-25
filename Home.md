@@ -7,7 +7,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 * [Locations](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Locations)
   * [Padded Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Padded-Room)
   * [Bath Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Bath-Room)
-  * [Canteen/Kitchen](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Canteen)
+  * [Canteen/Kitchen](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Canteen-&-Kitchen)
   * [Hydrotherapy Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Hydrotherapy-Room)
   * [Patients Dorm](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patients-Dorm)
   * [Surgery Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Surgery-Room)
