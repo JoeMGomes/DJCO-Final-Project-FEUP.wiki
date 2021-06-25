@@ -28,9 +28,7 @@ This wiki contains the Game Design Document for **Damian's Delusion**
 * Design
   * [Concept Art](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Concept-Art)
   * [Models and Textures](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Models-and-Textures)
-* Sound
-  * [Music](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Music)
-  * [Sound Effects](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Sound-Effects)
+
   
 
 ## Our team
