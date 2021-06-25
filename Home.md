@@ -11,7 +11,6 @@ This wiki contains the Game Design Document for **Damian's Delusion**
   * [Hydrotherapy Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Hydrotherapy-Room)
   * [Patients Dorm](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Patients-Dorm)
   * [Surgery Room](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Surgery-Room)
-  * [Entrance](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Entrance)
 * [Gameplay](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Gameplay)
 * [Mechanics](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Mechanics)
 * [Characters](https://github.com/JoeMGomes/FEUP-DJCO-Final-Project/wiki/Characters)
